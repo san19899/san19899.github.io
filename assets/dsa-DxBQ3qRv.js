@@ -1,0 +1,1 @@
+import{c as e}from"./createLucideIcon-DcJ_mmXp.js";import{t}from"./graph-page-BjuE3upk.js";import{s as n}from"./index-SxzFbO5M.js";import{t as r}from"./dsa-BLHv0y4H.js";var i=e(),a=function(){let{focus:e}=n.useSearch();return(0,i.jsx)(t,{doc:r,initialFocus:e})};export{a as component};
